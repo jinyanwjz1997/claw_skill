@@ -7,8 +7,10 @@ OpenClaw Skills Collection - 个人技能集合
 | 技能 | 功能 | 状态 |
 |------|------|------|
 | nano-banana-2 | AI 图片生成 | ✅ 就绪 |
-| summarize | 内容总结 | ✅ 就绪 |
-| tavily | AI 搜索 | ✅ 就绪 |
+| Summarize | 内容总结 | ✅ 就绪 |
+| tavily-search | AI 搜索 | ✅ 就绪 |
+| self-improving-agent | 学习记录 | ✅ 就绪 |
+| find-skills | 技能发现 | ✅ 就绪 |
 
 ## 📁 目录结构
 
